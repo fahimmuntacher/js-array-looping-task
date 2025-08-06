@@ -1,0 +1,8 @@
+let array1 = [1, 2, 3];
+let copyArray = [];
+// copyArray[0] = 99;
+for(number of array1){
+    copyArray.push(number);
+}
+copyArray[0] = 99;
+console.log(copyArray);
